@@ -106,18 +106,15 @@ Check versions:
 ```bash
 node -v
 npm -v
-git clone https://github.com/your-username/near-miss-dashboard.git
-cd near-miss-dashboard
+git clone https://github.com/aryan-rajj/Near_Miss_Safety_Dashboard
+cd Near_Miss_Safety_Dashboard
 npm install
 npm run dev
 http://localhost:5173
 ```
-### Build for Production (Optional)
-npm run build
 
 ### Project Structure
-<img width="919" height="648" alt="image" src="https://github.com/user-attachments/assets/4350d007-c875-4a38-a834-9840d502e154" />
-
+<img width="600" height="650" alt="image" src="https://github.com/user-attachments/assets/4350d007-c875-4a38-a834-9840d502e154" />
 
 ### Data Handling & Assumptions
 
@@ -154,5 +151,6 @@ Dark mode styling for charts is handled manually (SVG limitation)
 ### 🙌 Author
 
 Aryan Raj
+22JE0182
 B.Tech (Electronics & Communication Engineering)
 IIT (ISM) Dhanbad
