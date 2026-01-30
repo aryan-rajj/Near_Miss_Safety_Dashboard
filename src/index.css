@@ -1,0 +1,78 @@
+@import "tailwindcss";
+.select {
+  @apply p-2 rounded border 
+  bg-white dark:bg-gray-800
+  text-gray-800 dark:text-gray-200;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+  @apply bg-gray-100 dark:bg-gray-900 
+         text-gray-800 dark:text-gray-200
+         antialiased;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* -------------------------
+   Reusable UI Components
+-------------------------- */
+
+/* Select / Dropdown */
+.select {
+  @apply px-3 py-2 rounded-lg border 
+         bg-white dark:bg-gray-800
+         text-gray-800 dark:text-gray-200
+         border-gray-300 dark:border-gray-600
+         focus:outline-none focus:ring-2 focus:ring-blue-500
+         transition;
+}
+
+/* Card container */
+.card {
+  @apply bg-white dark:bg-gray-800
+         rounded-2xl
+         border border-gray-200 dark:border-gray-700
+         shadow-sm
+         hover:shadow-md
+         transition-shadow;
+}
+
+/* Section / Chart title */
+.section-title {
+  @apply text-lg font-semibold 
+         text-gray-800 dark:text-gray-100
+         mb-3;
+}
+
+/* KPI value emphasis */
+.kpi-value {
+  @apply text-2xl font-bold
+         text-gray-900 dark:text-gray-100;
+}
+
+/* KPI label */
+.kpi-label {
+  @apply text-sm text-gray-500 dark:text-gray-400;
+}
+
+/* Insight panel */
+.insight-box {
+  @apply bg-blue-50 dark:bg-gray-700
+         border border-blue-200 dark:border-gray-600
+         rounded-xl p-4;
+}
+
+/* -------------------------
+   Chart Enhancements
+-------------------------- */
+
+/* Tooltip fix for Recharts */
+.recharts-tooltip-wrapper {
+  outline: none !important;
+}
+
+/* Smooth chart rendering */
+svg {
+  overflow: visible;
+}
