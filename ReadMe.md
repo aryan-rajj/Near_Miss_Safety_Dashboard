@@ -116,27 +116,8 @@ http://localhost:5173
 npm run build
 
 ### Project Structure
-src/
-│
-├── components/
-│   ├── charts/
-│   │   ├── TrendChart.jsx
-│   │   ├── SeverityPie.jsx
-│   │   ├── ActionCauseBar.jsx
-│   │   ├── BehaviorPie.jsx
-│   │   └── LocationBar.jsx
-│   │
-│   ├── DarkModeToggle.jsx
-│   ├── Filters.jsx
-│   ├── KpiCards.jsx
-│   └── Insights.jsx
-│
-├── data/
-│   └── processData.js
-│
-├── App.jsx
-├── main.jsx
-└── index.css
+<img width="919" height="648" alt="image" src="https://github.com/user-attachments/assets/4350d007-c875-4a38-a834-9840d502e154" />
+
 
 ### Data Handling & Assumptions
 
